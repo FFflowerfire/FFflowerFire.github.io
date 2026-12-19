@@ -1,5 +1,7 @@
-if you want upload please use
-ffflowerfire.github.io/master
+if you want upload please push to
+git clone git@github.com:FFflowerfire/ffflowerfire.github.io.git
+Then commit git and link
+
 
 GitProject officialServer
 upload please use git
