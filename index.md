@@ -1,9 +1,11 @@
-if you want upload please push to
-git clone git@github.com:FFflowerfire/ffflowerfire.github.io.git
-Then commit git and link
-or remote to git@github.com:FFflowerfire/Web.git
+If you want to upload:
+1. Clone:
+`git clone git@github.com:FFflowerfire/ffflowerfire.github.io.git`
+2. Make your commit locally
+3. Add / switch remote to:
+`git@github.com:FFflowerfire/Web.git`
 
-GitProject officialServer
-upload please use git
-display please See code
-[Show code](https://ffflowerFire.github.io)
+GitProject official Server
+- Upload: use git
+- Display: see the code
+[Show code](https://ffflowerfire.github.io)
